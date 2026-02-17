@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="c88d05b6c383b210641dd60d050131af" sys_domain="global" table="x_937967_employe_0_employee_details" version="3" view="">
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_937967_employe_0_employee_details</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-17 14:51:23</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c88d05b6c383b210641dd60d050131af</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_937967_employe_0_employee_details</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Employee Job Portal" source="x_937967_employe_0">ed9ccd36c383b210641dd60d050131b9</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Employee Job Portal">ed9ccd36c383b210641dd60d050131b9</sys_scope>
+            <sys_update_name>sys_ui_section_c88d05b6c383b210641dd60d050131af</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-17 14:51:23</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>
