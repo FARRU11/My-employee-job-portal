@@ -1,5 +1,7 @@
 # My Employee Job Portal
 
+**🔗 Live demo:** [https://farru11.github.io/My-employee-job-portal/](https://farru11.github.io/My-employee-job-portal/)
+
 A lightweight job board you can run with no build step.
 
 - Browse and search jobs by keyword, category and type
