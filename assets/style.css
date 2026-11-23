@@ -1,0 +1,50 @@
+:root{--bg:#f5f7fb;--card:#fff;--text:#1b2433;--muted:#667085;--brand:#2563eb;--brand-d:#1d4ed8;--line:#e4e8f0;--ok:#16a34a;--radius:14px}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.topbar{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{font-weight:800;font-size:1.2rem;color:var(--text);text-decoration:none}
+nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.link{background:none;border:0;padding:8px 10px;font:inherit;color:var(--muted);cursor:pointer;border-radius:8px}
+.link:hover,.link.active{color:var(--text);background:var(--bg)}
+.pill{display:inline-block;min-width:20px;padding:0 6px;border-radius:99px;background:var(--brand);color:#fff;font-size:.75rem;text-align:center}
+.btn{font:inherit;border:1px solid var(--line);background:#fff;padding:9px 16px;border-radius:10px;cursor:pointer;font-weight:600}
+.btn:hover{border-color:var(--brand)}
+.btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.primary:hover{background:var(--brand-d)}
+.hero{background:linear-gradient(135deg,#1e3a8a,#2563eb 60%,#38bdf8);color:#fff;padding:56px 0 64px}
+.hero h1{margin:0 0 8px;font-size:clamp(1.8rem,4vw,2.8rem)}
+.hero p{margin:0 0 24px;opacity:.9}
+.search{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px;background:#fff;padding:10px;border-radius:var(--radius);box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.search input,.search select{border:1px solid var(--line);border-radius:10px;padding:12px;font:inherit;background:#fff;color:var(--text);min-width:0}
+.toolbar{display:flex;justify-content:space-between;align-items:baseline;margin:28px 0 14px}
+.toolbar h2{margin:0}
+.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px;margin-bottom:40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;gap:8px;transition:box-shadow .15s,transform .15s}
+.card:hover{box-shadow:0 8px 24px rgba(16,24,40,.08);transform:translateY(-2px)}
+.card h3{margin:0;font-size:1.1rem}
+.company{color:var(--muted);font-size:.95rem}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:.78rem;padding:2px 10px;border-radius:99px;background:#eef2ff;color:#3730a3}
+.tag.green{background:#dcfce7;color:#166534}
+.desc{color:#475467;font-size:.92rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.actions{display:flex;gap:8px;margin-top:auto;padding-top:8px}
+.actions .btn{flex:1;padding:8px 10px}
+.star{flex:0 0 44px!important}
+.star.on{background:#fef3c7;border-color:#f59e0b}
+.empty{text-align:center;color:var(--muted);padding:40px 0}
+.foot{color:var(--muted);font-size:.85rem;padding:20px;text-align:center}
+dialog{border:0;border-radius:var(--radius);padding:0;width:min(560px,92vw);box-shadow:0 20px 60px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(15,23,42,.5)}
+.dlg{padding:24px;display:flex;flex-direction:column;gap:12px;position:relative}
+.dlg h3{margin:0 0 4px}
+.dlg label{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:.9rem}
+.dlg input,.dlg select,.dlg textarea{border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit;font-weight:400}
+.dlg input:focus,.dlg select:focus,.dlg textarea:focus,.search input:focus,.search select:focus{outline:2px solid var(--brand);outline-offset:0}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.x{position:absolute;top:10px;right:12px;border:0;background:none;font-size:1.6rem;cursor:pointer;color:var(--muted)}
+#toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,80px);background:#111827;color:#fff;padding:12px 20px;border-radius:10px;opacity:0;transition:.25s;pointer-events:none}
+#toast.show{transform:translate(-50%,0);opacity:1}
+@media(max-width:640px){.search{grid-template-columns:1fr}.row{grid-template-columns:1fr}.bar{height:auto;padding:10px 20px;flex-wrap:wrap}}

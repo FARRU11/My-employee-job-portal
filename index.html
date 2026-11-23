@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Employee job portal: browse openings, search and filter, save jobs, apply, and post new vacancies." />
+  <title>My Employee Job Portal</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💼</text></svg>" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap bar">
+      <a class="brand" href="#top">💼 JobPortal</a>
+      <nav>
+        <button class="link" data-view="jobs">Jobs</button>
+        <button class="link" data-view="saved">Saved <span id="savedCount" class="pill">0</span></button>
+        <button class="link" data-view="applications">Applications <span id="appCount" class="pill">0</span></button>
+        <button class="btn primary" id="openPost">Post a job</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="wrap">
+      <h1>Find your next role</h1>
+      <p>Browse openings, save the ones you like and apply in seconds.</p>
+      <div class="search">
+        <input id="q" type="search" placeholder="Job title, company or skill" aria-label="Search jobs" />
+        <select id="category" aria-label="Category"></select>
+        <select id="type" aria-label="Job type">
+          <option value="">All types</option>
+          <option>Full-time</option><option>Part-time</option><option>Contract</option><option>Internship</option><option>Remote</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <div class="toolbar">
+      <h2 id="viewTitle">Open positions</h2>
+      <span id="count" class="muted"></span>
+    </div>
+    <div id="list" class="grid" aria-live="polite"></div>
+    <p id="empty" class="empty" hidden>No jobs match your search.</p>
+  </main>
+
+  <footer class="wrap foot">Demo project. Data is stored only in your browser (localStorage).</footer>
+
+  <dialog id="jobDialog">
+    <form method="dialog" class="dlg">
+      <button class="x" value="close" aria-label="Close">×</button>
+      <div id="jobDetail"></div>
+    </form>
+  </dialog>
+
+  <dialog id="applyDialog">
+    <form id="applyForm" class="dlg">
+      <button class="x" type="button" data-close aria-label="Close">×</button>
+      <h3>Apply for <span id="applyTitle"></span></h3>
+      <label>Full name<input name="name" required maxlength="80" /></label>
+      <label>Email<input name="email" type="email" required /></label>
+      <label>Short cover note<textarea name="note" rows="4" maxlength="500" placeholder="Why are you a good fit?"></textarea></label>
+      <button class="btn primary" type="submit">Submit application</button>
+    </form>
+  </dialog>
+
+  <dialog id="postDialog">
+    <form id="postForm" class="dlg">
+      <button class="x" type="button" data-close aria-label="Close">×</button>
+      <h3>Post a job</h3>
+      <label>Job title<input name="title" required maxlength="80" /></label>
+      <label>Company<input name="company" required maxlength="80" /></label>
+      <div class="row">
+        <label>Location<input name="location" required maxlength="60" /></label>
+        <label>Salary<input name="salary" placeholder="e.g. $60k - $80k" maxlength="40" /></label>
+      </div>
+      <div class="row">
+        <label>Category<select name="category" id="postCategory"></select></label>
+        <label>Type<select name="type"><option>Full-time</option><option>Part-time</option><option>Contract</option><option>Internship</option><option>Remote</option></select></label>
+      </div>
+      <label>Description<textarea name="description" rows="4" required maxlength="1000"></textarea></label>
+      <button class="btn primary" type="submit">Publish job</button>
+    </form>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
